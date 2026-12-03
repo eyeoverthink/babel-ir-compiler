@@ -1,0 +1,18 @@
+{
+  "name": "babel-ir-compiler",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency IEEE-754 arithmetic expression compiler, explicit-length binary knowledge-graph IR encoder/decoder, and differential test-oracle repair loop.",
+  "license": "Apache-2.0",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eyeoverthink/babel-ir-compiler.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
